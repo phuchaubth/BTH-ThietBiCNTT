@@ -48,6 +48,7 @@
 | **Hướng dẫn triển khai trên IIS** (kèm script trong `deploy/`) | [docs/TrienKhaiIIS.md](docs/TrienKhaiIIS.md) |
 | Chứng chỉ HTTPS Let's Encrypt tự gia hạn cho `thietbi.bth.org.vn` | [docs/ChungChiHTTPS.md](docs/ChungChiHTTPS.md) |
 | Quyết định nghiệp vụ & danh mục tham số hệ thống | [docs/QuyetDinhNghiepVu.md](docs/QuyetDinhNghiepVu.md) |
+| Đề xuất giải pháp quản lý tồn kho chế phẩm máu tại các BV nhận máu từ BTH | [docs/GiaiPhapTonKhoMau.md](docs/GiaiPhapTonKhoMau.md) |
 
 ## Kiểm thử
 
